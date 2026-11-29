@@ -30,7 +30,7 @@ I'm a Data Science graduate and former ServiceNow intern who builds AI products 
 | Role | Where | When |
 | --- | --- | --- |
 | **Open Source Contributor** | [Open Gigantic](https://github.com/OpenGigantic) | Jul 2026 – Present |
-| **Associate Data Engineer Intern** | ServiceNow, Sales & Analytics Team | Jun 2025 – Aug 2025 |
+| **Associate Data Engineer Intern** | ServiceNow | Jun 2025 – Aug 2025 |
 
 <details>
 <summary><b>ServiceNow highlights</b></summary>
