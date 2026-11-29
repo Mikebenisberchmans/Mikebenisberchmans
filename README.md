@@ -1,15 +1,22 @@
-<h1 align="center">Hi, I'm Mike Benis B 👋</h1>
+![Banner](https://private-user-images.githubusercontent.com/233282794/722665945-0e29d960-57be-4d24-8755-14c8215ba77c.svg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTU5NjA4MTAsIm5iZiI6MTc5NTk2MDUxMCwicGF0aCI6Ii8yMzMyODI3OTQvNzIyNjY1OTQ1LTBlMjlkOTYwLTU3YmUtNGQyNC04NzU1LTE0YzgyMTViYTc3Yy5zdmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEyOVQxMzU1MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hNGY1ZDMzZTNlNzYxNjc2NGE0YzNmZjYxYmI3NmNlMTlmNDhiMzQxMjdmMzA2ZjgxYzNiMGI5NmY1Mjg1ZTM3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZzdmclMkJ4bWwifQ.PtFWCC8jf7VlpiOT-UdxFHRwD_hDJy279JE-gBsGJdw)
 
 <p align="center">
-  <b>Data Scientist · AI Product Builder · Backend Developer · Agentic AI</b><br/>
-  I build AI & Data products from ideas to real-world deployments.
+  <b>I build AI & Data products from ideas to real-world deployments.</b>
 </p>
 
 <p align="center">
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-visit-915EFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/mike-benis"><img src="https://img.shields.io/badge/LinkedIn-mike--benis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mikebenisberchmans@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.instagram.com/__mik__al___ben__"><img src="https://img.shields.io/badge/Instagram-follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://portfolio07-r13llimqa-mikebenisberchmans-projects.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-18181B?style=flat-square&logo=googlechrome&logoColor=FF3B5C" alt="Portfolio"/>
+  </a>
+  <a href="https://linkedin.com/in/mike-benis" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-mike--benis-18181B?style=flat-square&logo=linkedin&logoColor=FF3B5C" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mikebenisberchmans@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-18181B?style=flat-square&logo=gmail&logoColor=FF3B5C" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/__mik__al___ben__" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-18181B?style=flat-square&logo=instagram&logoColor=FF3B5C" alt="Instagram"/>
+  </a>
 </p>
 
 ---
