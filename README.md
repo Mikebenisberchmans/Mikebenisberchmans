@@ -123,7 +123,7 @@ An SBERT + SVC pipeline that classifies multilingual civic petitions by urgency 
 
 I'm open to roles and collaborations in AI, data and agentic systems.
 
-- 🌐 Portfolio: [YOUR-PORTFOLIO-URL](https://portfolio07-r13llimqa-mikebenisberchmans-projects.vercel.app/)
+- 🌐 Portfolio: [@mike's-portfolio](https://portfolio07-r13llimqa-mikebenisberchmans-projects.vercel.app/)
 - 💼 LinkedIn: [linkedin.com/in/mike-benis](https://linkedin.com/in/mike-benis)
 - 📧 Email: [mikebenisberchmans@gmail.com](mailto:mikebenisberchmans@gmail.com)
 - 🐙 GitHub: [@Mikebenisberchmans](https://github.com/Mikebenisberchmans)
